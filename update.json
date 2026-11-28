@@ -1,16 +1,16 @@
 {
  "payload": {
-  "version": "1.1.0-beta.4",
+  "version": "1.1.0-beta.5",
   "date": "2026-11-28",
   "notes": {
-   "pt": "Exportar p/ Diretor também de rolos já copiados: escolha a pasta do rolo, do dia ou do projeto no HD; o app reaproveita os stills e gera só os que faltam. O botão fica sempre disponível.",
-   "en": "Export for Director now also works with already-copied reels: pick the reel, day or project folder; existing stills are reused and only missing ones are made. The button is always available."
+   "pt": "Exportar p/ Diretor com LUT: marque \"Aplicar LUT\" na janela de exportação para os stills do PDF e da pasta Stills HD saírem com a LUT de preview escolhida, também em rolos já copiados. A exportação roda em segundo plano.",
+   "en": "Export for Director with LUT: tick \"Apply LUT\" in the export window so the PDF and HD stills use the chosen preview LUT, also for already-copied reels. Export runs in the background."
   },
   "macos": {
-   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.4/DIT_Ingest_v1.1.0-beta.4_macOS.dmg",
-   "sha256": "710230e9dd82a9d3cf0a06d5bf8f1b5c9550a258efea6a0064213ddd83f6f919",
-   "size": 63592959
+   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.5/DIT_Ingest_v1.1.0-beta.5_macOS.dmg",
+   "sha256": "57c11a68d3ab9d00d51f22502787e3d41431710e66bb672fb8754c493f5b829b",
+   "size": 63624725
   }
  },
- "signature": "lfSMNZiDyqPoZca2uikaKkZIFQG9e18i5oE67TX6/0clN7HELZklJNdwxURlgkeYacbi9nUFaj+74C7kV4ZBDQ=="
+ "signature": "4URnuumXvMvcnyuJQSjBu3ycI8hb0EYxQPe77ctODVKBlmKrt52AkTFAoTD3cPiGqKy5+dwM5MsFIflBfm2cDg=="
 }
