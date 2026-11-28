@@ -1,0 +1,16 @@
+{
+ "payload": {
+  "version": "1.1.0-beta.2",
+  "date": "2026-11-28",
+  "notes": {
+   "pt": "Histórico de cópias (selo JÁ COPIADO), MD5/SHA-1 opcionais, cadeia de custódia por ASC MHL, proxies ProRes/H.264/DNxHR em segundo plano, aviso no celular (ntfy), upload para S3 e Frame.io (beta) e aviso de atualização.",
+   "en": "Copy history (ALREADY COPIED badge), optional MD5/SHA-1, chain of custody via ASC MHL, background ProRes/H.264/DNxHR proxies, phone alerts (ntfy), upload to S3 and Frame.io (beta) and update notifications."
+  },
+  "macos": {
+   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.2/DIT_Ingest_v1.1.0-beta.2_macOS.dmg",
+   "sha256": "a9a89143708696257cc13affa3040c892b84b47007cc32472b09269cb92ee1f9",
+   "size": 63581253
+  }
+ },
+ "signature": "5C/avvUyB1y6srzGhJMktbBfYigg6W223PfCwBikgu01d2hcaPRrKrG+xVBv18rjkXHtyQ7Ywbi31a65ZuN4BA=="
+}
