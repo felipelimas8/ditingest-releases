@@ -1,16 +1,16 @@
 {
  "payload": {
-  "version": "1.1.0-beta.3",
+  "version": "1.1.0-beta.4",
   "date": "2026-11-28",
   "notes": {
-   "pt": "Código de ativação curto da licença (XXXX-XXXX-XXXX-XXXX): digite em DIT Ingest › Gerenciar Licença…. A licença completa continua aceita, inclusive sem internet.",
-   "en": "Short license activation code (XXXX-XXXX-XXXX-XXXX): type it in DIT Ingest › Manage License…. The full license is still accepted, also offline."
+   "pt": "Exportar p/ Diretor também de rolos já copiados: escolha a pasta do rolo, do dia ou do projeto no HD; o app reaproveita os stills e gera só os que faltam. O botão fica sempre disponível.",
+   "en": "Export for Director now also works with already-copied reels: pick the reel, day or project folder; existing stills are reused and only missing ones are made. The button is always available."
   },
   "macos": {
-   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.3/DIT_Ingest_v1.1.0-beta.3_macOS.dmg",
-   "sha256": "c8ad24ccda36020ad98f709f9d29cc03deb7edcdf9f12dea7f6cb311ecc593a4",
-   "size": 63603361
+   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.4/DIT_Ingest_v1.1.0-beta.4_macOS.dmg",
+   "sha256": "710230e9dd82a9d3cf0a06d5bf8f1b5c9550a258efea6a0064213ddd83f6f919",
+   "size": 63592959
   }
  },
- "signature": "kwSrjC1a9OcWr6i1WLglPD3WMtOn8wnPSdjrdJcT3HGzuwwoOprR/Memsh5fVA0f9Q55/QC1hA9fdCtDghs6Dg=="
+ "signature": "lfSMNZiDyqPoZca2uikaKkZIFQG9e18i5oE67TX6/0clN7HELZklJNdwxURlgkeYacbi9nUFaj+74C7kV4ZBDQ=="
 }
