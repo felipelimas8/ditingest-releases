@@ -1,16 +1,16 @@
 {
  "payload": {
-  "version": "1.1.0-beta.5",
-  "date": "2026-11-28",
+  "version": "1.1.0-beta.6",
+  "date": "2026-12-01",
   "notes": {
-   "pt": "Exportar p/ Diretor com LUT: marque \"Aplicar LUT\" na janela de exportação para os stills do PDF e da pasta Stills HD saírem com a LUT de preview escolhida, também em rolos já copiados. A exportação roda em segundo plano.",
-   "en": "Export for Director with LUT: tick \"Apply LUT\" in the export window so the PDF and HD stills use the chosen preview LUT, also for already-copied reels. Export runs in the background."
+   "pt": "- **App assinado e notarizado pela Apple:** abre direto, sem \"Abrir Mesmo Assim\", e o Acesso Total ao Disco continua valendo nas próximas atualizações.\n- **Rolo pelo nome dos clipes:** ao selecionar o cartão, o rolo é lido dos clipes (Sony `A009C001_…`/`B004R001_…`, ARRI, Canon, RED, Blackmagic) e a câmera segue a letra do rolo. Nunca sobrescreve o rolo digitado à mão.\n- **Corrigido:** a pré-visualização do cartão não listava os clipes (erro `carried`).\n- Take bom/NG e anamórfico marcados na pré-visualização passam para o ingest do mesmo cartão.\n- **Restaurar Cartão › Travar de novo:** preenche a logagem e os HDs do ingest original a partir do backup da trava e força a conferência completa.",
+   "en": "- App signed and notarized by Apple: opens normally, and Full Disk Access is kept across updates.\n- Reel read from clip names when a card is selected (Sony, ARRI, Canon, RED, Blackmagic); the camera follows the reel letter.\n- Fixed: card preview didn't list clips.\n- Good/NG and anamorphic marks from the preview carry into the ingest.\n- Restore Card › Lock again: refills the original ingest's logging and drives and forces a full verification."
   },
   "macos": {
-   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.5/DIT_Ingest_v1.1.0-beta.5_macOS.dmg",
-   "sha256": "57c11a68d3ab9d00d51f22502787e3d41431710e66bb672fb8754c493f5b829b",
-   "size": 63624725
+   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.6/DIT_Ingest_v1.1.0-beta.6_macOS.dmg",
+   "sha256": "92ed5da87b9531bc36eea8ad9a4bf2d2cfe5df7fb4793914114acf9b4d0b1b33",
+   "size": 64543038
   }
  },
- "signature": "4URnuumXvMvcnyuJQSjBu3ycI8hb0EYxQPe77ctODVKBlmKrt52AkTFAoTD3cPiGqKy5+dwM5MsFIflBfm2cDg=="
+ "signature": "kpYML7V2b+VFMg5neez3q9hHqsnqzn1CnEtWIaaFY/UBoBJfUIxtJigLffk/2VM9qb92kB/y/mibt7EmlMVeCg=="
 }
