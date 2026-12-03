@@ -1,16 +1,16 @@
 {
  "payload": {
-  "version": "1.1.0-beta.7",
+  "version": "1.1.0-beta.8",
   "date": "2026-12-03",
   "notes": {
-   "pt": "…",
-   "en": "…"
+   "pt": "- Instalador .dmg com arte de fundo: arraste o app para Aplicativos.\n- Preparação para atualizações automáticas pelo GitHub (sem mudança no uso do app).",
+   "en": "- .dmg installer with background art: drag the app to Applications.\n- Groundwork for automated updates from GitHub (no change in how the app works)."
   },
   "macos": {
-   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.7/DIT_Ingest_v1.1.0-beta.7_macOS.dmg",
-   "sha256": "1ebfab70184122c6fb9683b99096b49b9ebfac68fd74bfc87046d9d8912632fb",
-   "size": 64550542
+   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.8/DIT_Ingest_v1.1.0-beta.8_macOS.dmg",
+   "sha256": "7b53b2aadb9c47dfddc3db56bd0a7972e3077988e1eae2a889c68e5a5ed5362d",
+   "size": 64478332
   }
  },
- "signature": "KWgHBWuk53cbrc+TSEaCffuHFznp8IgKjchYoGHFFTLeoOJR0N25Y6vdpThZVo61e3SvJVDQKrPJ9tCCmPCDCw=="
+ "signature": "+X/rgzBSVuVcRZvKNywtoYpdpt70JGY5NKimpvcEWWZe+mjCHXmu4PGeaEGoV0DTR9oNqMJlDixWSkN6nTr/CQ=="
 }
