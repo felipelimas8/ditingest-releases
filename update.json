@@ -1,16 +1,16 @@
 {
  "payload": {
-  "version": "1.1.0-beta.8",
+  "version": "1.1.0-beta.9",
   "date": "2026-12-03",
   "notes": {
-   "pt": "- Instalador .dmg com arte de fundo: arraste o app para Aplicativos.\n- Preparação para atualizações automáticas pelo GitHub (sem mudança no uso do app).",
-   "en": "- .dmg installer with background art: drag the app to Applications.\n- Groundwork for automated updates from GitHub (no change in how the app works)."
+   "pt": "Clipes gravados na vertical aparecem em pé (metadado do arquivo) e podem ser girados 90° com R / Shift+R; ajustes no Lightbox e no painel Pós-Ingest; correções da auditoria 3.",
+   "en": "Vertically shot clips now display upright (from file metadata) and can be rotated 90° with R / Shift+R; Lightbox and Post-Ingest panel fixes; audit 3 fixes."
   },
   "macos": {
-   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.8/DIT_Ingest_v1.1.0-beta.8_macOS.dmg",
-   "sha256": "7b53b2aadb9c47dfddc3db56bd0a7972e3077988e1eae2a889c68e5a5ed5362d",
-   "size": 64478332
+   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.9/DIT_Ingest_v1.1.0-beta.9_macOS.dmg",
+   "sha256": "941a4e311bb247b5d7a0b73b471c583ead4a9e4aa31debfb13bc7b9a9d309033",
+   "size": 64495740
   }
  },
- "signature": "+X/rgzBSVuVcRZvKNywtoYpdpt70JGY5NKimpvcEWWZe+mjCHXmu4PGeaEGoV0DTR9oNqMJlDixWSkN6nTr/CQ=="
+ "signature": "PI6EXHofHTIL4hCiOCJEQ7HLEAnIWI/0B1ua3Jg7/6+EvCmI2sT7ELo5G+yFxqBIqnoY/df53nivdntlzgh0CQ=="
 }
