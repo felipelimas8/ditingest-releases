@@ -1,16 +1,21 @@
 {
  "payload": {
-  "version": "1.1.0-beta.9",
-  "date": "2026-12-03",
+  "version": "1.1.0-beta.10",
+  "date": "2026-12-04",
   "notes": {
-   "pt": "Clipes gravados na vertical aparecem em pé (metadado do arquivo) e podem ser girados 90° com R / Shift+R; ajustes no Lightbox e no painel Pós-Ingest; correções da auditoria 3.",
-   "en": "Vertically shot clips now display upright (from file metadata) and can be rotated 90° with R / Shift+R; Lightbox and Post-Ingest panel fixes; audit 3 fixes."
+   "pt": "- **Análise de stills com IA**: no Inspetor, Claude, ChatGPT ou Gemini sugerem keywords, tipo de plano, descrição e problemas visíveis (Configurações › IA, com a sua chave de API).\n- **Menu Ajuda**: guias do app em português e inglês e **Perguntar ao Assistente…** (⌘?), que tira dúvidas sobre o app com a IA configurada.\n- **Janelas que cabem na tela**: a janela principal abre proporcional à tela e lembra tamanho e posição; painel esquerdo e Configurações sem textos cortados.",
+   "en": "- **AI still analysis**: in the Inspector, Claude, ChatGPT or Gemini suggest keywords, shot type, a description and visible issues (Settings › AI, with your own API key).\n- **Help menu**: app guides in English and Portuguese and **Ask the Assistant…** (⌘?), which answers questions about the app using the configured AI.\n- **Windows that fit the screen**: the main window opens sized to the screen and remembers its size and position; no more cut-off text in the left panel and Settings."
   },
   "macos": {
-   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.9/DIT_Ingest_v1.1.0-beta.9_macOS.dmg",
-   "sha256": "941a4e311bb247b5d7a0b73b471c583ead4a9e4aa31debfb13bc7b9a9d309033",
-   "size": 64495740
+   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.10/DIT_Ingest_v1.1.0-beta.10_macOS.dmg",
+   "sha256": "54968d5d4e8f0220b53ff50239aa38a6713cbfa105ac1d659e41eecf13be1557",
+   "size": 86910216
+  },
+  "windows": {
+   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.10/DIT_Ingest_Setup_v1.1.0-beta.10.exe",
+   "sha256": "0a265a85a8aa5541b50ceaa0c217264d84cae3dc96799650a53648ce269d8a83",
+   "size": 150705228
   }
  },
- "signature": "PI6EXHofHTIL4hCiOCJEQ7HLEAnIWI/0B1ua3Jg7/6+EvCmI2sT7ELo5G+yFxqBIqnoY/df53nivdntlzgh0CQ=="
+ "signature": "S/crd/tIH4q4q3RLNsduOOfwhWcmX5MeKa+bXU2IRJCH48N9rCvkFijGaN7V4a+P5wgE5PZyjkgFjTQnMCHmDw=="
 }
