@@ -1,21 +1,21 @@
 {
  "payload": {
-  "version": "1.1.0-beta.10",
-  "date": "2026-12-04",
+  "version": "1.1.0-beta.11",
+  "date": "2026-12-14",
   "notes": {
-   "pt": "- **Análise de stills com IA**: no Inspetor, Claude, ChatGPT ou Gemini sugerem keywords, tipo de plano, descrição e problemas visíveis (Configurações › IA, com a sua chave de API).\n- **Menu Ajuda**: guias do app em português e inglês e **Perguntar ao Assistente…** (⌘?), que tira dúvidas sobre o app com a IA configurada.\n- **Janelas que cabem na tela**: a janela principal abre proporcional à tela e lembra tamanho e posição; painel esquerdo e Configurações sem textos cortados.",
-   "en": "- **AI still analysis**: in the Inspector, Claude, ChatGPT or Gemini suggest keywords, shot type, a description and visible issues (Settings › AI, with your own API key).\n- **Help menu**: app guides in English and Portuguese and **Ask the Assistant…** (⌘?), which answers questions about the app using the configured AI.\n- **Windows that fit the screen**: the main window opens sized to the screen and remembers its size and position; no more cut-off text in the left panel and Settings."
+   "pt": "- Card de origem mostra o uso do cartão (usado/total e %) e o tempo gravado (REC). Em Sony a duração é exata pelo XML da câmera; nas outras é estimada pelo bitrate e aparece com ~.\n- Relatório HTML, CSV e contact sheet trazem a duração total gravada.\n- Suporte ao Sony FX5 / X-OCN: metadados do M01.xml, thumb da câmera e pasta _CINE.",
+   "en": "- Source card shows card usage (used/total and %) and recorded time (REC). On Sony cards the duration is exact from the camera XML; on others it is estimated from bitrate and shown with ~.\n- HTML report, CSV and contact sheet include the total recorded duration.\n- Sony FX5 / X-OCN support: M01.xml metadata, camera thumbnail and _CINE folder."
   },
   "macos": {
-   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.10/DIT_Ingest_v1.1.0-beta.10_macOS.dmg",
-   "sha256": "54968d5d4e8f0220b53ff50239aa38a6713cbfa105ac1d659e41eecf13be1557",
-   "size": 86910216
+   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.11/DIT_Ingest_v1.1.0-beta.11_macOS.dmg",
+   "sha256": "c7531b3b0c115f3ca2c458833379634df4c67e4018503ef749bae3550576d0d3",
+   "size": 86927624
   },
   "windows": {
-   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.10/DIT_Ingest_Setup_v1.1.0-beta.10.exe",
-   "sha256": "0a265a85a8aa5541b50ceaa0c217264d84cae3dc96799650a53648ce269d8a83",
-   "size": 150705228
+   "url": "https://github.com/felipelimas8/ditingest-releases/releases/download/v1.1.0-beta.11/DIT_Ingest_Setup_v1.1.0-beta.11.exe",
+   "sha256": "41f5b946a972f0e16896479772d49ee876d62bb35baca175d128fed87ed6fece",
+   "size": 151264515
   }
  },
- "signature": "S/crd/tIH4q4q3RLNsduOOfwhWcmX5MeKa+bXU2IRJCH48N9rCvkFijGaN7V4a+P5wgE5PZyjkgFjTQnMCHmDw=="
+ "signature": "6BFyV8gTM4tsDUv2WuVNZ3Rc1T0W0TlByCDX149ZA2eC/WXqUEh4ZhzeMn1yXLIylq/+F6/lH5hX2OykQrYjDA=="
 }
